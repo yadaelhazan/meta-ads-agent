@@ -1,0 +1,17 @@
+{
+  "name": "meta-ads-agent",
+  "version": "2.0.0",
+  "description": "Meta Ads agent: WhatsApp bot + campaign analysis + lead alerts",
+  "type": "module",
+  "scripts": {
+    "agent": "node --use-system-ca --env-file=.env agent.js",
+    "webhook": "node webhook.js",
+    "start": "node start.cjs"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

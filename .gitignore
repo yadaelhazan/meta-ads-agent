@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+report_*.txt
+pending_actions.json
+pending_leads.json
+config.json
+node_modules/
+.claude/
+*.bak*
+*.log

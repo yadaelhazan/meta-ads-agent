@@ -1,0 +1,30 @@
+services:
+  - type: web
+    name: meta-ads-agent
+    env: node
+    plan: free
+    rootDir: bot
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: FB_ACCESS_TOKEN
+        sync: false
+      - key: FB_AD_ACCOUNT_ID
+        sync: false
+      - key: CAMPAIGN_NAME_FILTER
+        sync: false
+      - key: WA_PHONE_NUMBER_ID
+        sync: false
+      - key: WA_VERIFY_TOKEN
+        sync: false
+      - key: OWNER_PHONE
+        sync: false
+      - key: CRON_SECRET
+        sync: false
+      - key: BRAND_NAME
+        sync: false
+      - key: BENCHMARK_CPL
+        sync: false
+      - key: TARGET_CPL
+        sync: false

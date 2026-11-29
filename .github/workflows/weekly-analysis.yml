@@ -1,0 +1,15 @@
+name: Weekly Analysis
+
+on:
+  schedule:
+    - cron: "0 7 * * 0"  # כל ראשון 10:00 ישראל (07:00 UTC)
+  workflow_dispatch:      # הפעלה ידנית מ-GitHub אם צריך
+
+jobs:
+  trigger:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger weekly analysis
+        run: |
+          curl --max-time 120 --fail \
+            "${{ secrets.BOT_URL }}/cron?secret=${{ secrets.CRON_SECRET }}"
