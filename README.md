@@ -65,7 +65,7 @@ cp -r claude-skill/campaign-copywriter ~/.claude/skills/
 
 ### 5. ניתוח שבועי אוטומטי (אופציונלי)
 ב-GitHub: **Settings ← Secrets ← Actions**, הוסף `BOT_URL` (בלי `/` בסוף) ו-`CRON_SECRET`.
-הוורקפלואו ב-`.github/workflows/` מפעיל ניתוח בכל יום ראשון.
+העתק את `examples/weekly-analysis.yml` אל `.github/workflows/` במאגר שלך, והוא יפעיל ניתוח בכל יום ראשון.
 
 ---
 
